@@ -1,16 +1,16 @@
 ## Hi, I'm Corneel
 
-I build data and AI tools for Dutch education, and a software factory to build them with.
+I build data and AI tools for Dutch education. I also build a software factory, which runs on my home server.
 
-### 🚀 What I'm building
+## 🎓 Day job
 
-* [🏭 lighthouse](https://github.com/CorneeldH/lighthouse) - My software factory, from issue to green pull request, with a friendly interface. On the roadmap: support for multiple coding agents and richer telemetry
-* 🤖 paia (private) - My personal AI agent. Turns meetings, voice notes and email into linked notes in Obsidian, and writes my morning briefing
+* [Cefero](https://www.cefero.nl) - Founder. Data and AI that work for education
+* [CEDA](https://github.com/cedanl) - Project lead, within Npuls. Open-source data products for Dutch education
 
-### 🎓 Day job
+## 🚀 What I'm building
 
-* [🧡 Cefero](https://www.cefero.nl) - Founder. Data and AI that work for education
-* [🧩 CEDA](https://github.com/cedanl) - Project lead, within Npuls. Open-source data products for Dutch education
+* [lighthouse](https://github.com/CorneeldH/lighthouse) - My software factory, from issue to green pull request, with a friendly interface. On the roadmap: support for multiple coding agents and richer telemetry
+* paia (private) - My personal AI agent. Turns meetings, voice notes and email into linked notes in Obsidian, and writes my morning briefing. The code is so tailored to my own devices and workflows that open-sourcing it would not be useful
 
 ## 🏠 My home server
 
@@ -18,43 +18,42 @@ I build data and AI tools for Dutch education, and a software factory to build t
 
 ### 🧠 AI & Inference
 
-* [🦙 llama.cpp](https://github.com/ggml-org/llama.cpp) + [llama-swap](https://github.com/mostlygeek/llama-swap) - Run Qwen 3.6 (~61 tokens/s), Qwen3-Coder and Gemma 4
-* [🔀 LiteLLM](https://github.com/BerriAI/litellm) - One gateway to local and cloud models
-* [🎙️ whisper.cpp](https://github.com/ggml-org/whisper.cpp) - Transcribes meetings and voice notes
-* [🗣️ Speaches](https://github.com/speaches-ai/speaches) - Speech to text, and text to speech
-* [📄 Docling](https://github.com/docling-project/docling) + [MinerU](https://github.com/opendatalab/MinerU) - Turn PDFs into text a model can use
-* [🔥 Firecrawl](https://github.com/firecrawl/firecrawl) - Fetches web pages for my agents
+* [llama.cpp](https://github.com/ggml-org/llama.cpp) + [llama-swap](https://github.com/mostlygeek/llama-swap) - Run Qwen 3.6 (~61 tokens/s), Qwen3-Coder and Gemma 4
+* [LiteLLM](https://github.com/BerriAI/litellm) - One gateway to local and cloud models
+* [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - Transcribes meetings and voice notes
+* [Speaches](https://github.com/speaches-ai/speaches) - Speech to text, and text to speech
+* [Docling](https://github.com/docling-project/docling) + [MinerU](https://github.com/opendatalab/MinerU) - Turn PDFs into text a model can use
+* [Firecrawl](https://github.com/firecrawl/firecrawl) - Fetches web pages for my agents
 
-### 🧰 Coding Agents
+### 🔍 Agent Insights
 
-* [✳️ Claude Code](https://github.com/anthropics/claude-code) - Writes the code
-* [🔍 Codex](https://github.com/openai/codex) - Reviews the code
-* 🔧 kenn-forge - Console for pull requests, issues and workspaces
-* [📜 agentsview](https://github.com/kenn-io/agentsview) - Searches the agent sessions of three machines
+* [kenn-forge](https://github.com/kenn-io/forge) - Console for pull requests, issues and workspaces
+* [agentsview](https://github.com/kenn-io/agentsview) - Searches the agent sessions of three machines
+* [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-collector) - Collects telemetry from my coding agents
 
 ### 📚 Media & Knowledge
 
-* [📷 Immich](https://github.com/immich-app/immich) - Photos
-* [📰 Miniflux](https://github.com/miniflux/v2) - RSS reader
-* [📬 msgvault](https://github.com/kenn-io/msgvault) - Mail archive
-* [📖 Zensical](https://github.com/zensical/zensical) - Project documentation
+* [Immich](https://github.com/immich-app/immich) - Photos
+* [Miniflux](https://github.com/miniflux/v2) - RSS reader
+* [msgvault](https://github.com/kenn-io/msgvault) - Mail archive
+* [Zensical](https://github.com/zensical/zensical) - Project documentation
 
 ### 🔌 Network & Storage
 
-* [🛡️ AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) - Blocks ads and trackers
-* [🧭 Unbound](https://github.com/NLnetLabs/unbound) - Recursive DNS resolver
-* [🪣 RustFS](https://github.com/rustfs/rustfs) - S3 storage
-* [🔄 Syncthing](https://github.com/syncthing/syncthing) - Syncs files between my machines
-* [🔔 ntfy](https://github.com/binwiederhier/ntfy) - Notifications
-* 💾 NAS (coming soon) - TrueNAS and ZFS
+* [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) - Blocks ads and trackers
+* [Unbound](https://github.com/NLnetLabs/unbound) - Recursive DNS resolver
+* [RustFS](https://github.com/rustfs/rustfs) - S3 storage
+* [Syncthing](https://github.com/syncthing/syncthing) - Syncs files between my machines
+* [ntfy](https://github.com/binwiederhier/ntfy) - Notifications
+* NAS (coming soon) - TrueNAS and ZFS
 
-### 📈 Monitoring
+### 📈 Server Monitoring
 
-* [🏡 Homepage](https://github.com/gethomepage/homepage) - Start page for all of this
-* [🌡️ Beszel](https://github.com/henrygd/beszel) - CPU, GPU and memory over time
-* [💓 Gatus](https://github.com/TwiN/gatus) - Checks if everything is up
-* [✈️ Cockpit](https://github.com/cockpit-project/cockpit) - Manages the machine
-* [📊 Grafana](https://github.com/grafana/grafana) - Dashboards, fed by [Prometheus](https://github.com/prometheus/prometheus), [Loki](https://github.com/grafana/loki) and [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-collector)
+* [Homepage](https://github.com/gethomepage/homepage) - Start page for all of this
+* [Beszel](https://github.com/henrygd/beszel) - CPU, GPU and memory over time
+* [Gatus](https://github.com/TwiN/gatus) - Checks if everything is up
+* [Cockpit](https://github.com/cockpit-project/cockpit) - Manages the machine
+* [Grafana](https://github.com/grafana/grafana) - Dashboards, fed by [Prometheus](https://github.com/prometheus/prometheus) and [Loki](https://github.com/grafana/loki)
 
 ## 💬 Tips or experience to share?
 
