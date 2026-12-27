@@ -10,7 +10,7 @@ I build data and AI tools for Dutch education and myself ;-)
 ## What I'm building
 
 * [lighthouse](https://github.com/CorneeldH/lighthouse) - My software factory, from issue to green pull request, with a friendly interface. On the roadmap: support for multiple coding agents and richer telemetry
-* paia (private) - My personal AI agent. Turns meetings, voice notes and email into linked notes in Obsidian, and writes my morning briefing. The code is so tailored to my own devices and workflows that open-sourcing it would not be useful
+* paia (private) - My personal AI agent. Turns meetings, voice notes and email into linked notes in Obsidian, and writes my morning briefing. The code is so tailored to my own devices and workflows that open-sourcing it would not be useful for now
 
 ## 🏠 My home server
 
