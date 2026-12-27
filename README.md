@@ -1,75 +1,88 @@
-## Hi, I'm Corneel
+<img src="assets/banner.svg" width="100%" alt="Hi, I'm Corneel. Data and AI for Dutch education. Built in a software factory, on a small box at home.">
 
-I build data and AI tools for Dutch education, and a software factory to build them with.
+<div align="center">
 
-### What I'm building
+[🏭 The factory](#-what-im-building) · [🏠 The home server](#-the-home-server) · [🎓 Day job](#-day-job) · [💬 Got tips?](#-got-tips)
 
-- **[lighthouse](https://github.com/CorneeldH/lighthouse)**: my software factory, from issue to green pull request, with a friendly interface. Agents write the code. A test gate, a reviewer from a different model family and evidence in every PR keep them honest. One Go binary, and it is used to build itself. On the roadmap: support for multiple coding agents and richer telemetry.
-- **paia** (private): my personal AI agent. It turns meetings, voice notes and email into linked notes in Obsidian, and writes my morning briefing.
+</div>
 
-### The home server
+## 🚀 What I'm building
 
-A small box at home that does a lot of the work: a Beelink GTR9 Pro with Fedora Linux, a Ryzen AI Max+ 395 and 128 GB of memory, shared by CPU and GPU.
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <a href="https://github.com/CorneeldH/lighthouse"><img src="assets/lighthouse.svg" alt="lighthouse, my software factory"></a><br>
+      <sub>An issue goes in, a green pull request comes out. Agents write the code, and a second model tries to prove them wrong. It builds itself, too.</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <img src="assets/paia.svg" alt="paia, my second memory"><br>
+      <sub>Listens to my meetings, reads my mail, links it all in Obsidian and briefs me in the morning. Private, because it knows too much.</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="#-the-home-server"><img src="assets/home-server.svg" alt="The home server, 128 GB of fun"></a><br>
+      <sub>A Beelink GTR9 Pro that got slightly out of hand. See below.</sub>
+    </td>
+  </tr>
+</table>
 
-**🧠 AI and inference**
+> 🗺️ Next up for [lighthouse](https://github.com/CorneeldH/lighthouse): support for multiple coding agents, and richer telemetry.
 
-| Tool | What it does here |
-|---|---|
-| llama.cpp + llama-swap | Runs Qwen 3.6 (~61 tokens/s), Qwen3-Coder and Gemma 4 |
-| LiteLLM | One gateway to local and cloud models |
-| whisper.cpp | Turns speech into text |
-| Speaches | Speech to text, and text to speech |
-| Docling + MinerU | Read documents, so I don't have to |
-| Firecrawl | Reads the web |
+## 🏠 The home server
 
-**🏭 Software factory**
+*Ryzen AI Max+ 395, 128 GB of memory shared by CPU and GPU, Fedora Linux. Small box, big ambitions.*
 
-| Tool | What it does here |
-|---|---|
-| lighthouse | From issue to green pull request |
-| Claude Code + Codex | One builds, the other reviews |
-| kenn-forge | Console for pull requests, issues and workspaces |
-| agentsview | Finds back what my agents did, on three machines |
+### 🧠 The brains
 
-**📚 Media and knowledge**
+* [🦙 llama.cpp](https://github.com/ggml-org/llama.cpp) + [llama-swap](https://github.com/mostlygeek/llama-swap) - Qwen 3.6, Qwen3-Coder and Gemma 4 take turns. Qwen 3.6 does ~61 tokens/s
+* [🔀 LiteLLM](https://github.com/BerriAI/litellm) - One front door for local and cloud models
+* [👂 whisper.cpp](https://github.com/ggml-org/whisper.cpp) - Listens, so I don't have to take notes
+* [🗣️ Speaches](https://github.com/speaches-ai/speaches) - Talks back
+* [📄 Docling](https://github.com/docling-project/docling) + [MinerU](https://github.com/opendatalab/MinerU) - Read the PDFs nobody wants to read
+* [🔥 Firecrawl](https://github.com/firecrawl/firecrawl) - Reads the web for my agents
 
-| Tool | What it does here |
-|---|---|
-| Immich | Photos |
-| Miniflux | RSS |
-| msgvault | Mail archive |
-| Zensical | Project documentation |
+### 🏭 The factory floor
 
-**🔌 Network and storage**
+* [🚨 lighthouse](https://github.com/CorneeldH/lighthouse) - Runs the line, from issue to pull request
+* [👷 Claude Code](https://github.com/anthropics/claude-code) - Builds it
+* [🧐 Codex](https://github.com/openai/codex) - Finds out what is wrong with it
+* 🎛️ kenn-forge - The control room for pull requests, issues and workspaces
+* [🕵️ agentsview](https://github.com/kenn-io/agentsview) - Remembers what my agents did last Tuesday
 
-| Tool | What it does here |
-|---|---|
-| AdGuard Home | Filters ads and trackers |
-| Unbound | Recursive DNS resolver |
-| RustFS | S3 storage |
-| Syncthing | Keeps files in sync |
-| ntfy | Tells me when something needs me |
-| 💾 *Coming soon* | A NAS with TrueNAS and ZFS, because one copy is no copy |
+### 📚 The library
 
-**📈 Monitoring**
+* [📷 Immich](https://github.com/immich-app/immich) - The photo album, minus the big tech
+* [📰 Miniflux](https://github.com/miniflux/v2) - RSS is not dead
+* [📬 msgvault](https://github.com/kenn-io/msgvault) - The mail archive, so nothing gets lost
+* [📖 Zensical](https://github.com/zensical/zensical) - Docs, because future me forgets
 
-| Tool | What it does here |
-|---|---|
-| Homepage | Start page for everything in this list |
-| Beszel | CPU, GPU and memory over time |
-| Gatus | Checks if everything is still up |
-| Cockpit | Manages the machine |
-| Grafana, Prometheus, Loki + OpenTelemetry | Dashboards, metrics and logs, because I like to know what my agents are up to |
+### 🔌 The basement
 
-### Day job
+* [🛡️ AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) - Shows ads the door
+* [🧭 Unbound](https://github.com/NLnetLabs/unbound) - Asks the internet for directions itself
+* [🪣 RustFS](https://github.com/rustfs/rustfs) - My own S3 buckets
+* [🔄 Syncthing](https://github.com/syncthing/syncthing) - The same files, everywhere
+* [🔔 ntfy](https://github.com/binwiederhier/ntfy) - Taps me on the shoulder
+* 💾 *Coming soon: a NAS* - TrueNAS and ZFS, because one copy is no copy
 
-- Founder of [Cefero](https://www.cefero.nl): data and AI that work for education.
-- Project lead of [CEDA](https://github.com/cedanl) within Npuls: open-source data products for Dutch education.
+### 📈 The watchtower
 
-I choose open source, open standards and hosting within Europe. An institution should decide where its data is kept, and be able to switch later.
+* [🏡 Homepage](https://github.com/gethomepage/homepage) - The start page that keeps this list honest
+* [🌡️ Beszel](https://github.com/henrygd/beszel) - Takes the temperature
+* [💓 Gatus](https://github.com/TwiN/gatus) - Checks if everyone is still alive
+* [✈️ Cockpit](https://github.com/cockpit-project/cockpit) - For when I want to push real buttons
+* [📊 Grafana](https://github.com/grafana/grafana), [Prometheus](https://github.com/prometheus/prometheus), [Loki](https://github.com/grafana/loki) + [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-collector) - More graphs than one person needs
 
-### Tips or experience to share?
+## 🎓 Day job
 
-Do you run something similar at home, or are you building a software factory too? I'd love to hear what works for you, and what doesn't. Find me on [LinkedIn](https://www.linkedin.com/in/corneeldenhartogh/) or mail [corneel@cefero.nl](mailto:corneel@cefero.nl). :-)
+* [🧡 Cefero](https://www.cefero.nl) - Founder. Data and AI that work for education
+* [🧩 CEDA](https://github.com/cedanl) - Project lead, within Npuls. Open-source data products for Dutch education
+
+Open source, open standards, hosted in Europe. Your data should live where *you* decide.
+
+## 💬 Got tips?
+
+Running something similar at home? Building a software factory too? Tell me what works, and especially what blew up. 💥
+
+[💼 LinkedIn](https://www.linkedin.com/in/corneeldenhartogh/) · [📮 corneel@cefero.nl](mailto:corneel@cefero.nl)
 
 > "[Be] not the one who debunks, but the one who assembles." — Bruno Latour
