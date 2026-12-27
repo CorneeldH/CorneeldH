@@ -1,6 +1,6 @@
 ## Hi, I'm Corneel
 
-I build data and AI tools for Dutch education and myself.
+I build data and AI tools for Dutch education and myself ;-)
 
 ## Day job
 
@@ -54,8 +54,6 @@ I build data and AI tools for Dutch education and myself.
 * [Gatus](https://github.com/TwiN/gatus) - Checks if everything is up
 * [Cockpit](https://github.com/cockpit-project/cockpit) - Manages the machine
 * [Grafana](https://github.com/grafana/grafana) - Dashboards, fed by [Prometheus](https://github.com/prometheus/prometheus) and [Loki](https://github.com/grafana/loki)
-
-
 
 ## 💬 Tips or experience to share?
 
