@@ -55,6 +55,8 @@ I build data and AI tools for Dutch education and myself.
 * [Cockpit](https://github.com/cockpit-project/cockpit) - Manages the machine
 * [Grafana](https://github.com/grafana/grafana) - Dashboards, fed by [Prometheus](https://github.com/prometheus/prometheus) and [Loki](https://github.com/grafana/loki)
 
+
+
 ## 💬 Tips or experience to share?
 
 Do you run something similar, or are you building a software factory too? I'd love to hear from you, on [LinkedIn](https://www.linkedin.com/in/corneeldenhartogh/) or at [corneel@cefero.nl](mailto:corneel@cefero.nl) :-)
