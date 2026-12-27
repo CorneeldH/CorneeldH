@@ -29,8 +29,6 @@ A small box at home that does a lot of the work:
 
 I choose open source, open standards and hosting within Europe. An institution should decide where its data is kept, and be able to switch later.
 
-In addition to information science, I studied philosophy. The most practical field of study.
-
 > "[Be] not the one who debunks, but the one who assembles." — Bruno Latour
 
 [cefero.nl](https://www.cefero.nl) · [LinkedIn](https://www.linkedin.com/in/corneeldenhartogh/)
