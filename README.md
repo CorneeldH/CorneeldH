@@ -20,6 +20,7 @@ A small box at home that does a lot of the work:
 - 🚦 **The bouncer**: my own gatekeeper, which pauses heavy jobs before they eat all the memory
 - 📈 **Dashboards**: Grafana and Prometheus, because I like to know what my agents are up to
 - 📷 **Off duty**: Immich for photos, Miniflux for RSS
+- 💾 **Coming soon**: a NAS with TrueNAS and ZFS, because one copy is no copy
 
 ### Day job
 
