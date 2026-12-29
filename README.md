@@ -4,7 +4,7 @@ I build data and AI tools for Dutch education and myself ;-)
 
 > "[Be] not the one who debunks, but the one who assembles." — Bruno Latour
 
-So I like to build open source and together with others.
+So I like to build in the open, together with others.
 
 Ideas, suggestions and questions are always welcome, via a [GitHub issue](https://github.com/CorneeldH/CorneeldH/issues), [LinkedIn](https://www.linkedin.com/in/corneeldenhartogh/) or [email](mailto:corneel@cefero.nl).
 
