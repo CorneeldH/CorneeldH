@@ -4,7 +4,9 @@ I build data and AI tools for Dutch education and myself ;-)
 
 > "[Be] not the one who debunks, but the one who assembles." — Bruno Latour
 
-So I build together and in the open. In CEDA, institutions share and improve the same open-source tools, while each decides where its own data is kept. At home I do the same on a small scale, with my own photos, mail and AI models.
+So I like to build open source and together with others.
+
+Ideas, suggestions and questions are always welcome, via a [GitHub issue](https://github.com/CorneeldH/CorneeldH/issues), [LinkedIn](https://www.linkedin.com/in/corneeldenhartogh/) or [email](mailto:corneel@cefero.nl).
 
 ## Day job
 
