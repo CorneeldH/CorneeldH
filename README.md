@@ -2,6 +2,10 @@
 
 I build data and AI tools for Dutch education and myself ;-)
 
+> "[Be] not the one who debunks, but the one who assembles." — Bruno Latour
+
+So I build together and in the open. In CEDA, institutions share and improve the same open-source tools, while each decides where its own data is kept. At home I do the same on a small scale, with my own photos, mail and AI models.
+
 ## Day job
 
 * [Cefero](https://www.cefero.nl) - Founder. Data and AI that work for education
@@ -58,5 +62,3 @@ I build data and AI tools for Dutch education and myself ;-)
 ## 💬 Tips or experience to share?
 
 Do you run something similar, or are you building a software factory too? I'd love to hear from you, on [LinkedIn](https://www.linkedin.com/in/corneeldenhartogh/) or at [corneel@cefero.nl](mailto:corneel@cefero.nl) :-)
-
-> "[Be] not the one who debunks, but the one who assembles." — Bruno Latour
